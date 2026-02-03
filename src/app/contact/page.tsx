@@ -11,19 +11,19 @@ const contactLinks = [
   {
     label: "WhatsApp",
     description: "Respuesta rápida, ideal para consultas iniciales.",
-    href: "https://wa.me/57XXXXXXXXXX",
+    href: "https://wa.me/573003943986",
     cta: "Enviar mensaje",
   },
   {
     label: "Email",
     description: "Para propuestas formales o envío de documentación.",
-    href: "mailto:tu@email.com",
+    href: "mailto:die.ar.90@gmail.com",
     cta: "Enviar email",
   },
   {
     label: "LinkedIn",
     description: "Conectemos profesionalmente.",
-    href: "https://linkedin.com/in/",
+    href: "https://www.linkedin.com/in/diego-buitrago-4568241b8/",
     cta: "Ver perfil",
   },
 ];

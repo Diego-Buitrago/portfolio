@@ -16,7 +16,7 @@ export default function Home() {
           Disponible para oportunidades laborales y proyectos freelance.
         </p>
         <div className="flex flex-wrap gap-4 pt-2">
-          <CTA label="Ver proyectos" href="/projects" />
+          <CTA label="Mi experiencia" href="/experience" />
           <CTA label="Contáctame" href="/contact" variant="secondary" />
         </div>
       </section>

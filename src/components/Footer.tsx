@@ -10,7 +10,7 @@ export default function Footer() {
             Contacto
           </Link>
           <a
-            href="https://linkedin.com/in/"
+            href="https://www.linkedin.com/in/diego-buitrago-4568241b8/"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-foreground"
@@ -18,7 +18,7 @@ export default function Footer() {
             LinkedIn
           </a>
           <a
-            href="https://github.com/"
+            href="https://github.com/Diego-Buitrago"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-foreground"
