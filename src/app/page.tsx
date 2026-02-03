@@ -1,65 +1,70 @@
-import Image from "next/image";
+import CTA from "@/components/CTA";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="flex flex-col gap-16 py-12 sm:py-24">
+      {/* Hero */}
+      <section className="flex flex-col gap-6">
+        <p className="text-sm font-medium uppercase tracking-widest text-accent">
+          Full Stack Developer
+        </p>
+        <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+          Hola, soy Diego Buitrago
+        </h1>
+        <p className="max-w-2xl text-lg leading-relaxed text-muted">
+          Desarrollo aplicaciones web modernas con React, Next.js y Node.js.
+          Disponible para oportunidades laborales y proyectos freelance.
+        </p>
+        <div className="flex flex-wrap gap-4 pt-2">
+          <CTA label="Ver proyectos" href="/projects" />
+          <CTA label="Contáctame" href="/contact" variant="secondary" />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Resumen de servicios */}
+      <section className="flex flex-col gap-6">
+        <h2 className="text-2xl font-bold tracking-tight">¿Qué puedo hacer por ti?</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="rounded-lg border border-border bg-card p-6">
+            <h3 className="font-semibold">Desarrollo Web</h3>
+            <p className="mt-2 text-sm text-muted">
+              Aplicaciones completas con frontend y backend, desde la idea hasta producción.
+            </p>
+          </div>
+          <div className="rounded-lg border border-border bg-card p-6">
+            <h3 className="font-semibold">Landing Pages</h3>
+            <p className="mt-2 text-sm text-muted">
+              Páginas rápidas, responsivas y optimizadas para convertir visitantes en clientes.
+            </p>
+          </div>
+          <div className="rounded-lg border border-border bg-card p-6">
+            <h3 className="font-semibold">Consultoría</h3>
+            <p className="mt-2 text-sm text-muted">
+              Asesoría en arquitectura, mejores prácticas y revisión de código.
+            </p>
+          </div>
+          <div className="rounded-lg border border-border bg-card p-6">
+            <h3 className="font-semibold">Soporte</h3>
+            <p className="mt-2 text-sm text-muted">
+              Mantenimiento continuo, corrección de bugs y mejoras para tu proyecto.
+            </p>
+          </div>
         </div>
-      </main>
+        <CTA label="Ver todos los servicios" href="/services" variant="secondary" />
+      </section>
+
+      {/* CTA final */}
+      <section className="rounded-lg border border-border bg-card p-8 text-center sm:p-12">
+        <h2 className="text-2xl font-bold tracking-tight">
+          ¿Tienes un proyecto en mente?
+        </h2>
+        <p className="mx-auto mt-3 max-w-md text-muted">
+          Hablemos sobre cómo puedo ayudarte a convertir tu idea en realidad.
+        </p>
+        <div className="mt-6">
+          <CTA label="Hablemos" href="/contact" />
+        </div>
+      </section>
     </div>
   );
 }
